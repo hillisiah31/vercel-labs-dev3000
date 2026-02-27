@@ -117,7 +117,7 @@ export function ReportPending({ runId, userId, workflowType, projectName }: Repo
   useEffect(() => {
     if (!logsRef.current) return
     logsRef.current.scrollTop = logsRef.current.scrollHeight
-  }, [progressLogs])
+  }, [])
 
   const normalizedStepNumber = normalizeStepNumber(stepNumber)
   const activeStepLabel = typeof normalizedStepNumber === "number" ? STEP_LABELS[normalizedStepNumber] : null

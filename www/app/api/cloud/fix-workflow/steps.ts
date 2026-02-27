@@ -1195,7 +1195,7 @@ head -n 300 ${outputDir}/routes.ndjson 2>/dev/null | sort -t: -k2,2nr | head -10
 }
 
 async function pullDevelopmentEnvViaCliInSandbox(
-  sandbox: Sandbox,
+  _sandbox: Sandbox,
   projectDir: string | undefined,
   projectId: string | undefined,
   teamId: string | undefined,
